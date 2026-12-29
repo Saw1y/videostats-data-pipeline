@@ -1,0 +1,25 @@
+# Большой датасет не хранится в Git (скачивается с HuggingFace)
+data/videostats.csv
+
+# Данные и логи контейнеров
+airflow/volumes/
+airflow/logs/
+clickhouse/fs/volumes/clickhouse-node-01/db/
+clickhouse/fs/volumes/clickhouse-node-01/log/
+clickhouse/fs/volumes/clickhouse-keeper-01/clickhouse/
+clickhouse/fs/volumes/clickhouse-keeper-01/log/
+kafka/fs/volumes/
+logs/
+
+# Локальная база и кэш
+airflow.db
+*.log
+__pycache__/
+*.pyc
+.venv/
+
+# Файлы редакторов и macOS
+.idea/
+.vscode/
+.DS_Store
+._*
