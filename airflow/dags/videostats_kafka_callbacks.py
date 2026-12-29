@@ -20,11 +20,7 @@ def check_kafka_message(message):
 
 
 def process_consumed_batch(messages):
-    """ConsumeFromTopicOperator: вызывается один раз на батч.
-
-    Сообщения не разбираем и не декодируем. Callback нужен только для того,
-    чтобы ConsumeFromTopicOperator двигал offset и изредка писал прогресс.
-    """
+    """ConsumeFromTopicOperator: вызывается один раз на батч."""
     global _consumed_total
 
     if not messages:
